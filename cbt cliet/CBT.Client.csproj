@@ -1,0 +1,97 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CBT.Client</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="-AvaloniaResources" />
+    <EmbeddedResource Include="-AvaloniaResources" LogicalName="!AvaloniaResources" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.ObjectModel">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Controls">
+      <HintPath>..\wit\payload\Avalonia.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Base">
+      <HintPath>..\wit\payload\Avalonia.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Controls.WebView">
+      <HintPath>..\wit\payload\Avalonia.Controls.WebView.dll</HintPath>
+    </Reference>
+    <Reference Include="CBT.Shared">
+      <HintPath>..\wit\payload\CBT.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CommunityToolkit.Mvvm">
+      <HintPath>..\wit\payload\CommunityToolkit.Mvvm.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Markup.Xaml">
+      <HintPath>..\wit\payload\Avalonia.Markup.Xaml.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Desktop">
+      <HintPath>..\wit\payload\Avalonia.Desktop.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Fonts.Inter">
+      <HintPath>..\wit\payload\Avalonia.Fonts.Inter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Json">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Http.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.ComponentModel.TypeConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="Avalonia.Themes.Fluent">
+      <HintPath>..\wit\payload\Avalonia.Themes.Fluent.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
