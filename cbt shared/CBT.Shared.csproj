@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CBT.Shared</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Net.Http">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Security.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Formats.Tar">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Formats.Tar.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Text.Encoding.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Json">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.Net.Http.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>..\..\..\..\Program Files\dotnet\shared\Microsoft.NETCore.App\10.0.15\System.IO.Compression.ZipFile.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
