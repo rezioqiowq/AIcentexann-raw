@@ -32,3 +32,4 @@ A desktop-based Computer Based Test (CBT) application built using **Avalonia UI 
 ---
 
 *Developed for digital assessment and examination needs at SMA Alfa Centauri.*
+<img width="735" height="706" alt="image" src="https://github.com/user-attachments/assets/1a8357a0-deb2-4890-828f-3e662e516a00" />
